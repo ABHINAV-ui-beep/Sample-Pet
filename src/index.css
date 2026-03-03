@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Avoid broad caret/outline overrides which can cause visual blinking.
+  Keep normal browser caret and focus outlines for accessibility.
+  Use specific selectors below to control selection where needed. */
+
+/* Re-enable caret for actual inputs */
+input,
+textarea,
+[contenteditable] {
+  caret-color: auto !important;
+  outline: auto !important; /* Allow normal focus outlines on inputs */
+}
+
+/* Disable text selection and caret on double-click for non-editable elements */
+.dashboard-container,
+.main-content,
+.sidebar,
+.stat-card,
+.appointments-table,
+.pet-health-container,
+.health-records {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: default;
+}
+
+/* Allow text selection on inputs and textareas */
+input,
+textarea,
+[contenteditable] {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+  cursor: text;
+}
